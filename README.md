@@ -10,7 +10,6 @@ A proposta foi praticar a criação de uma tela de login utilizando HTML e CSS, 
 
 * HTML5
 * CSS3
-* Boxicons
 
 ## O que pratiquei
 
@@ -23,7 +22,3 @@ A proposta foi praticar a criação de uma tela de login utilizando HTML e CSS, 
 ### Observação
 
 Este projeto possui finalidade educacional e representa uma etapa do meu aprendizado em desenvolvimento front-end.
-
-⸻
-
-Desenvolvido durante meus estudos com o Dev Club. 💜
