@@ -19,6 +19,6 @@ A proposta foi praticar a criação de uma tela de login utilizando HTML e CSS, 
 * Efeitos de hover.
 * Glassmorphism.
 
-### 💡Observação
+### ⚠️ Observação
 
 Este projeto possui finalidade educacional e representa uma etapa do meu aprendizado em desenvolvimento front-end.
